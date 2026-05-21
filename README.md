@@ -89,7 +89,7 @@ SmartSoilAI/
 ## 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/SmartSoilAI.git
+git clone https://github.com/iblamesrix/SmartSoilAI.git
 ```
 
 ## 2️⃣ Navigate to Project Folder
@@ -180,10 +180,10 @@ The system analyzes multiple soil parameters including:
 
 ## Sri Kanth
 
-Machine Learning Enthusiast | AI Developer | Full Stack Learner
+Machine Learning Enthusiast | AI Developer | Full Stack python devloper
 
 - GitHub: https://github.com/iblamesrix
-- LinkedIn: Add your LinkedIn profile here
+- LinkedIn:  https://www.linkedin.com/in/sri-kanth-3a696822a/
 
 ---
 
@@ -192,9 +192,5 @@ Machine Learning Enthusiast | AI Developer | Full Stack Learner
 This project is licensed under the MIT License.
 
 ---
-
-# ⭐ Support
-
-If you like this project, give it a ⭐ on GitHub.
 
 
